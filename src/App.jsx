@@ -158,7 +158,7 @@ function App() {
     `).join('')
 
     const contenidoTicket = `
-      <div class="logo">LOGO DE LA EMPRESA</div>
+      <img src="/logo.webp" class="logo" alt="Papaloapan desde 1995">
 
       <h2>TICKET DE TRASPASO</h2>
 
@@ -241,16 +241,15 @@ function App() {
             break-before: page;
             page-break-before: always;
           }
-
-          .logo {
-            height: 65px;
-            border: 1px dashed #777;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 12px;
-            font-weight: bold;
-          }
+.logo {
+  display: block;
+  width: 100%;
+  max-width: 65mm;
+  max-height: 22mm;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto 8px;
+}
 
           h2, h3, .centrado {
             text-align: center;
