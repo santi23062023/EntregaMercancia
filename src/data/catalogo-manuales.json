@@ -1,0 +1,656 @@
+{
+  "productos": [
+    {
+      "material": "2211752",
+      "producto": "PAPAS 3 8 RECTAS"
+    },
+    {
+      "material": "2700662",
+      "producto": "PAPAS GAJO KG"
+    },
+    {
+      "material": "2700911",
+      "producto": "BONELESS DE POLLO"
+    },
+    {
+      "material": "2700922",
+      "producto": "PAPAS DE 3 8 KG"
+    },
+    {
+      "material": "2213028",
+      "producto": "HAMBURGUESA RESERVA DON JAVIER PAQ"
+    },
+    {
+      "material": "2213073",
+      "producto": "HIGADO DE RES"
+    },
+    {
+      "material": "2213702",
+      "producto": "HAMBURGUESA 150 GR"
+    },
+    {
+      "material": "2213704",
+      "producto": "BISTEC DE SIRLOIN CONDIMENTADO"
+    },
+    {
+      "material": "2213705",
+      "producto": "T-BONE NATURAL"
+    },
+    {
+      "material": "2213706",
+      "producto": "NEW YORK NATURAL"
+    },
+    {
+      "material": "2213707",
+      "producto": "RIB-EYE NATURAL"
+    },
+    {
+      "material": "2213708",
+      "producto": "BOLINES MARINADOS 900 GRS"
+    },
+    {
+      "material": "2213709",
+      "producto": "ARRACHERA PAPALOAPAN MARINADA"
+    },
+    {
+      "material": "2213710",
+      "producto": "ARRACHERA OUTSIDE MARINADA"
+    },
+    {
+      "material": "2213714",
+      "producto": "TASAJO ESPECIAL CONDIMENTADO"
+    },
+    {
+      "material": "2213718",
+      "producto": "BISTEC DE LOMO CONDIMENTADO"
+    },
+    {
+      "material": "2213719",
+      "producto": "CARNE PARA ASAR CONDIMENTADA"
+    },
+    {
+      "material": "2213720",
+      "producto": "ASADO DE TIRA MARINADO"
+    },
+    {
+      "material": "2213721",
+      "producto": "COSTILLA PARA ASAR MARINADA PAQ"
+    },
+    {
+      "material": "2213723",
+      "producto": "ARRACHERA INSIDE  MARINADA"
+    },
+    {
+      "material": "2213726",
+      "producto": "SIRLOIN NATURAL"
+    },
+    {
+      "material": "2213727",
+      "producto": "MOLIDA SELECTA"
+    },
+    {
+      "material": "2213736",
+      "producto": "NEW-YORK NATURAL 250 GRMS"
+    },
+    {
+      "material": "2213739",
+      "producto": "CARNE SECA SABOR TRADICIONAL 50 G"
+    },
+    {
+      "material": "2213740",
+      "producto": "MACHACA SABOR TRADICIONAL 50G"
+    },
+    {
+      "material": "91332032",
+      "producto": "T-BONE CORTE NATURAL"
+    },
+    {
+      "material": "91531072",
+      "producto": "BOLINES MARINADOS  PAQ 1/2"
+    },
+    {
+      "material": "91731172",
+      "producto": "AGUJA PARA ASAR MARINADA  PAQ"
+    },
+    {
+      "material": "91831162",
+      "producto": "CARNE ASADERO"
+    },
+    {
+      "material": "2213021",
+      "producto": "SIRLOIN RESERVA DON JAVIER"
+    },
+    {
+      "material": "2213029",
+      "producto": "ROAST BEEF C/HUESO  RESERVA DON JAVIER"
+    },
+    {
+      "material": "2213038",
+      "producto": "COSTILLA DE RIB EYE A LA PARRILLA"
+    },
+    {
+      "material": "2213068",
+      "producto": "ARRACHERA MARINADA"
+    },
+    {
+      "material": "2213164",
+      "producto": "ARRACHERA ESPECIAL INSIDE"
+    },
+    {
+      "material": "2213165",
+      "producto": "BISTEC DE SIRLON PAPALOAPAN"
+    },
+    {
+      "material": "91032232",
+      "producto": "MOLIDA SELECTA PAPALOAPAN"
+    },
+    {
+      "material": "91131222",
+      "producto": "MOLIDA SELECTA 3KG"
+    },
+    {
+      "material": "91231182",
+      "producto": "BISTEC DE SIRLON PAPALOAPAN"
+    },
+    {
+      "material": "91235072",
+      "producto": "SIRLOIN RESERVA DON JAVIER"
+    },
+    {
+      "material": "91235212",
+      "producto": "PICAÑA  RESERVA DE DON JAVIER"
+    },
+    {
+      "material": "91331032",
+      "producto": "ROAST BEEF C HUESO MARINADO"
+    },
+    {
+      "material": "91331102",
+      "producto": "PUNTAS DE CORTES MARINADAS-MAY"
+    },
+    {
+      "material": "91331132",
+      "producto": "BISTEC DE RIB-EYE"
+    },
+    {
+      "material": "91335022",
+      "producto": "T-BONE RESERVA DON JAVIER"
+    },
+    {
+      "material": "91335112",
+      "producto": "NEW YORK RESERVA DON JAVIER"
+    },
+    {
+      "material": "91431132",
+      "producto": "ARRACHERA ESPECIAL INSIDE"
+    },
+    {
+      "material": "91435032",
+      "producto": "RIB EYE RESERVA DON JAVIER"
+    },
+    {
+      "material": "91531142",
+      "producto": "PRODUCTO PRUEBA KILO 1"
+    },
+    {
+      "material": "91631022",
+      "producto": "ARRACHERA PAPALOAPAN MARINADA MAYOREO"
+    },
+    {
+      "material": "91631091",
+      "producto": "BISTEC DE RES PAPALOAPAN"
+    },
+    {
+      "material": "91631092",
+      "producto": "BISTEC DE RES PAPALOAPAN"
+    },
+    {
+      "material": "91731182",
+      "producto": "COSTILLA EN TROZO MARINADA"
+    },
+    {
+      "material": "91831182",
+      "producto": "CARNE ASADERO MAYOREO"
+    },
+    {
+      "material": "52271",
+      "producto": "MATERIA PRIMA CHORIZO"
+    },
+    {
+      "material": "2700322",
+      "producto": "TRIPA DE LECHE"
+    },
+    {
+      "material": "2700331",
+      "producto": "JIBA"
+    },
+    {
+      "material": "2700333",
+      "producto": "CDI-R HIGADO"
+    },
+    {
+      "material": "2700334",
+      "producto": "CDI-R PATA DE RES"
+    },
+    {
+      "material": "2700400",
+      "producto": "GRASA Y PELLEJOS"
+    },
+    {
+      "material": "2700674",
+      "producto": "CDI-R LENGUA DE RES"
+    },
+    {
+      "material": "2701326",
+      "producto": "CDI-R GOOSENECK NAC"
+    },
+    {
+      "material": "2701335",
+      "producto": "CDI-R ARRACHERA MARINADA"
+    },
+    {
+      "material": "2701338",
+      "producto": "PANZA DE RES"
+    },
+    {
+      "material": "2701339",
+      "producto": "CDI-R PANZA DE RES"
+    },
+    {
+      "material": "11031041",
+      "producto": "RECORTE POPULAR"
+    },
+    {
+      "material": "11131011",
+      "producto": "CENTRO CARA"
+    },
+    {
+      "material": "11131031",
+      "producto": "BOLA"
+    },
+    {
+      "material": "11131032",
+      "producto": "BOLA"
+    },
+    {
+      "material": "11131041",
+      "producto": "BOLA"
+    },
+    {
+      "material": "11131091",
+      "producto": "EMPUJE"
+    },
+    {
+      "material": "11131111",
+      "producto": "GOOSENECK DE RES"
+    },
+    {
+      "material": "11131121",
+      "producto": "CHAMBARETE C H  TRASERO"
+    },
+    {
+      "material": "11131161",
+      "producto": "CHAMBARETE C HUESO-MIXTO"
+    },
+    {
+      "material": "11131172",
+      "producto": "CHAMBARETE C HUESO-MIXTO CONG"
+    },
+    {
+      "material": "11131232",
+      "producto": "HUESO TUETANERO"
+    },
+    {
+      "material": "11131282",
+      "producto": "HUESO PERICO"
+    },
+    {
+      "material": "11231011",
+      "producto": "AGUAYON SIN TAPA"
+    },
+    {
+      "material": "11231031",
+      "producto": "TAPA DE AGUAYON"
+    },
+    {
+      "material": "11231041",
+      "producto": "SIRLOIN"
+    },
+    {
+      "material": "11331011",
+      "producto": "ROAST BEEF"
+    },
+    {
+      "material": "11331071",
+      "producto": "ROAST BEEF C HUESO"
+    },
+    {
+      "material": "11331072",
+      "producto": "ROAST BEEF C/HUESO CONG."
+    },
+    {
+      "material": "11331081",
+      "producto": "NEW YORK"
+    },
+    {
+      "material": "11331111",
+      "producto": "FILETE DE RES LIMPIO-CAÑA"
+    },
+    {
+      "material": "11331121",
+      "producto": "FILETE CABEZA"
+    },
+    {
+      "material": "11331151",
+      "producto": "T-BONE SIN CABEZA"
+    },
+    {
+      "material": "11331152",
+      "producto": "T-BONE SIN CABEZA CONG."
+    },
+    {
+      "material": "11431011",
+      "producto": "RIB-EYE"
+    },
+    {
+      "material": "11431041",
+      "producto": "CHULETA DE RES"
+    },
+    {
+      "material": "11431091",
+      "producto": "TOMAHAWK"
+    },
+    {
+      "material": "11531071",
+      "producto": "CLOD"
+    },
+    {
+      "material": "11531141",
+      "producto": "PESCUEZO C HUESO"
+    },
+    {
+      "material": "11531201",
+      "producto": "P MOLER"
+    },
+    {
+      "material": "11631052",
+      "producto": "ARRACHERA"
+    },
+    {
+      "material": "11631071",
+      "producto": "CONCHA"
+    },
+    {
+      "material": "11731012",
+      "producto": "OUT SIDE ARRACHERA"
+    },
+    {
+      "material": "11731051",
+      "producto": "AGUJA P ASAR"
+    },
+    {
+      "material": "11731061",
+      "producto": "AGUJA C HUESO"
+    },
+    {
+      "material": "11731071",
+      "producto": "SUADERO"
+    },
+    {
+      "material": "11731112",
+      "producto": "COSTILLA CON HUESO CONG. 2"
+    },
+    {
+      "material": "11831021",
+      "producto": "SHORT RIB"
+    },
+    {
+      "material": "11831051",
+      "producto": "DIEZMILLO"
+    },
+    {
+      "material": "11831052",
+      "producto": "DIEZMILLO CONG."
+    },
+    {
+      "material": "11831091",
+      "producto": "DIEZMILLO C HUESO"
+    },
+    {
+      "material": "11831092",
+      "producto": "DIEZMILLO C HUESO"
+    },
+    {
+      "material": "11831101",
+      "producto": "PECHO S HUESO"
+    },
+    {
+      "material": "11831131",
+      "producto": "BRISKET"
+    },
+    {
+      "material": "41131011",
+      "producto": "CENTRO CARA"
+    },
+    {
+      "material": "41131031",
+      "producto": "BOLA"
+    },
+    {
+      "material": "41131111",
+      "producto": "GOOSENECK DE RES"
+    },
+    {
+      "material": "41131282",
+      "producto": "HUESO PERICO"
+    },
+    {
+      "material": "41231041",
+      "producto": "SIRLOIN"
+    },
+    {
+      "material": "41331081",
+      "producto": "NEW YORK"
+    },
+    {
+      "material": "41331111",
+      "producto": "FILETE DE RES LIMPIO-CAÑA"
+    },
+    {
+      "material": "41431041",
+      "producto": "CHULETA DE RES"
+    },
+    {
+      "material": "41731061",
+      "producto": "AGUJA C/HUESO"
+    },
+    {
+      "material": "41731071",
+      "producto": "SUADERO"
+    },
+    {
+      "material": "86145012",
+      "producto": "PATA DE RES"
+    },
+    {
+      "material": "86152032",
+      "producto": "HIGADO"
+    },
+    {
+      "material": "91031072",
+      "producto": "RECORTE DE RES POPULAR"
+    },
+    {
+      "material": "92141062",
+      "producto": "C- PIERNA ENCHILADA 3 KGS"
+    },
+    {
+      "material": "95121011",
+      "producto": "ARRACHERA MARINADA CONG."
+    },
+    {
+      "material": "2700160",
+      "producto": "NUGGET S DE POLLO"
+    },
+    {
+      "material": "2700199",
+      "producto": "MILANESA DE POLLO"
+    },
+    {
+      "material": "2700577",
+      "producto": "PAVO AMERICANO"
+    },
+    {
+      "material": "2213079",
+      "producto": "MILANESA DE POLLO EMPANIZADA"
+    },
+    {
+      "material": "2213081",
+      "producto": "HAMBURGUESA DE POLLO"
+    },
+    {
+      "material": "2700162",
+      "producto": "FILETE SALMON"
+    },
+    {
+      "material": "2700753",
+      "producto": "FILETE TILAPIA"
+    },
+    {
+      "material": "2700800",
+      "producto": "FILETE DE ATUN ALETA AMARILLA"
+    },
+    {
+      "material": "2213403",
+      "producto": "CHORIZO ASADERO"
+    },
+    {
+      "material": "2213405",
+      "producto": "CARNE AL PASTOR"
+    },
+    {
+      "material": "2213406",
+      "producto": "CHISTORRA AHUMADA PAPALOAPAN"
+    },
+    {
+      "material": "2213414",
+      "producto": "CHISTORRA ARGENTINA"
+    },
+    {
+      "material": "2213415",
+      "producto": "CHORIZO ARGENTINO"
+    },
+    {
+      "material": "2213416",
+      "producto": "SALCHICHA PARA ASAR PAPALOAPAN"
+    },
+    {
+      "material": "2213421",
+      "producto": "ALITAS MARINADAS PAQ"
+    },
+    {
+      "material": "2213089",
+      "producto": "CS ST. LOUIS RIBS FRESCO"
+    },
+    {
+      "material": "2213090",
+      "producto": "CS BABY BACK RIBS FRESCO"
+    },
+    {
+      "material": "2213091",
+      "producto": "CS PORK BELLY SKIN ON FRESCO"
+    },
+    {
+      "material": "2213093",
+      "producto": "CS FILETE DE CERDO FRESCO"
+    },
+    {
+      "material": "2213094",
+      "producto": "CS PORK JOWL MEAT 3 PZS FRESCO"
+    },
+    {
+      "material": "2213098",
+      "producto": "SALCHICHA DE RES"
+    },
+    {
+      "material": "2213252",
+      "producto": "CHORIZO ARGENTINO SABOR HABANERO"
+    },
+    {
+      "material": "2213650",
+      "producto": "CON SABOR CHORIZO DE CERDO MAYOREO"
+    },
+    {
+      "material": "2213652",
+      "producto": "PIERNA ENCHILADA MAYOREO"
+    },
+    {
+      "material": "2213664",
+      "producto": "SALCHICHA PARRILLERA"
+    },
+    {
+      "material": "2700176",
+      "producto": "MANTECA DE CERDO"
+    },
+    {
+      "material": "2700278",
+      "producto": "EAV-C CHORIZO DE CERDO"
+    },
+    {
+      "material": "2700282",
+      "producto": "CS PIERNA SIN HUESO FRESCO"
+    },
+    {
+      "material": "2700287",
+      "producto": "CS MANITAS"
+    },
+    {
+      "material": "2700288",
+      "producto": "CS CAÑA DE LOMO FRESCO"
+    },
+    {
+      "material": "2700290",
+      "producto": "CS ENTRECOT S/F AL VACIO FRESCO"
+    },
+    {
+      "material": "2700511",
+      "producto": "SESOS DE CERDO"
+    },
+    {
+      "material": "2700563",
+      "producto": "ESPINAZO DE CERDO"
+    },
+    {
+      "material": "2700564",
+      "producto": "COSTILLA DE CERDO"
+    },
+    {
+      "material": "2700611",
+      "producto": "PIERNA DE CERDO AHUMADA"
+    },
+    {
+      "material": "2700925",
+      "producto": "PIERNA S H"
+    },
+    {
+      "material": "2700929",
+      "producto": "CODILLO DE CERDO"
+    },
+    {
+      "material": "2700934",
+      "producto": "LOMO DE CERDO"
+    },
+    {
+      "material": "2702350",
+      "producto": "CHULETA AHUMADA"
+    },
+    {
+      "material": "2702351",
+      "producto": "TOCINO"
+    },
+    {
+      "material": "2703390",
+      "producto": "CD PIERNA S HUESO"
+    }
+  ]
+}

@@ -519,3 +519,386 @@ footer {
     transform: translateY(0) scale(1);
   }
 }
+
+/* ========================================
+   MEJORA VISUAL - ENTREGA DE MERCANCÍA
+======================================== */
+
+/* PANEL DE ESCANEO */
+.scan-panel {
+  box-shadow: 0 5px 20px rgba(23, 59, 104, 0.06);
+  transition: box-shadow 0.2s ease;
+}
+
+.scan-area {
+  background: linear-gradient(135deg, #f4f8fd, #ffffff);
+  border: 2px dashed #a9bfd8;
+  border-radius: 14px;
+  padding: 28px;
+  gap: 22px;
+  transition: all 0.2s ease;
+}
+
+.scan-area:focus-within {
+  border-color: #2873bd;
+  background: #f0f7ff;
+  box-shadow: 0 0 0 4px rgba(40, 115, 189, 0.09);
+}
+
+.scan-symbol {
+  width: 62px;
+  height: 62px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #e3effd;
+  border-radius: 15px;
+  font-size: 34px;
+}
+
+.scan-input-area {
+  flex: 1;
+  min-width: 0;
+}
+
+.scan-input-area strong {
+  display: block;
+  color: #173b68;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.scan-input-area input {
+  width: 100%;
+  padding: 15px 17px;
+  border: 1px solid #d5dfeb;
+  border-radius: 9px;
+  background: white;
+  color: #173b68;
+  font-size: 15px;
+  font-weight: 600;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.scan-input-area input:focus {
+  border-color: #2873bd;
+  box-shadow: 0 0 0 3px rgba(40, 115, 189, 0.12);
+}
+
+.scan-input-area input::placeholder {
+  color: #a0acba;
+  font-weight: 400;
+}
+
+/* BOTÓN AGREGAR PRODUCTO */
+.acciones-productos {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 17px;
+}
+
+.acciones-productos button {
+  border: none;
+  border-radius: 9px;
+  padding: 13px 21px;
+  background: #173b68;
+  color: white;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(23, 59, 104, 0.18);
+  transition: all 0.2s ease;
+}
+
+.acciones-productos button:hover {
+  background: #245b91;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(23, 59, 104, 0.22);
+}
+
+/* BOTONES DE ACCIONES */
+.actions {
+  flex-wrap: wrap;
+  box-shadow: 0 5px 20px rgba(23, 59, 104, 0.05);
+}
+
+.actions button {
+  background: #245b91;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 13px 17px;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.actions button:hover:not(:disabled) {
+  background: #173b68;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(23, 59, 104, 0.18);
+}
+
+.actions button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.actions button:disabled {
+  background: #dce2e9;
+  color: #8793a2;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* BOTÓN PREPARAR ENTREGA */
+.actions button:last-child {
+  background: #218653;
+}
+
+.actions button:last-child:hover:not(:disabled) {
+  background: #176b40;
+}
+
+/* TABLA */
+.inventory-panel {
+  box-shadow: 0 5px 20px rgba(23, 59, 104, 0.05);
+}
+
+tbody tr:hover {
+  background: #f6f9fd;
+}
+
+tbody tr {
+  transition: background 0.15s ease;
+}
+
+/* AJUSTES PARA PANTALLAS PEQUEÑAS */
+@media (max-width: 750px) {
+  .scan-area {
+    align-items: flex-start;
+    padding: 17px;
+    gap: 12px;
+  }
+
+  .scan-symbol {
+    width: 45px;
+    height: 45px;
+    font-size: 25px;
+  }
+
+  .acciones-productos {
+    justify-content: stretch;
+  }
+
+  .acciones-productos button {
+    width: 100%;
+  }
+
+  .actions {
+    gap: 10px;
+  }
+}
+
+/* MENSAJE DE CONFIRMACIÓN DE ESCANEO */
+.scan-message {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 800;
+  padding: 20px 15px;
+  margin-top: 18px;
+  border-radius: 12px;
+  line-height: 1.5;
+}
+
+.scan-message.success {
+  color: #176b40;
+  background: #e8f7ef;
+  border: 1px solid #b8e5ca;
+}
+
+.scan-message.error {
+  color: #b42318;
+  background: #fff0ef;
+  border: 1px solid #f5c2be;
+}
+
+.scan-message.info {
+  color: #245b91;
+  background: #edf5ff;
+  border: 1px solid #c9def5;
+}
+
+@media (max-width: 750px) {
+  .scan-message {
+    font-size: 18px;
+  }
+}
+
+/* NOMBRE Y CONFIRMACIÓN DEL PRODUCTO */
+.scan-product-name {
+  display: block;
+  font-size: 27px;
+  font-weight: 900;
+  text-align: center;
+  color: #176b40;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+.scan-message-text {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  color: #3d6650;
+}
+
+@media (max-width: 750px) {
+  .scan-product-name {
+    font-size: 21px;
+  }
+
+  .scan-message-text {
+    font-size: 14px;
+  }
+}
+/* BUSQUEDA DE PRODUCTOS */
+.resultados-busqueda {
+  width: 100%;
+  max-height: 320px;
+  overflow-y: scroll;
+  overscroll-behavior: contain;
+  scrollbar-width: auto;
+  scrollbar-color: #8da8c5 #edf2f7;
+  position: relative;
+  margin-top: 12px;
+  background: #ffffff;
+  border: 1px solid #dce3eb;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+}
+
+.resultados-busqueda button {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 13px 16px;
+  background: #ffffff;
+  border: none;
+  border-bottom: 1px solid #edf0f4;
+  cursor: pointer;
+  text-align: left;
+}
+
+.resultados-busqueda button:hover {
+  background: #eef6ff;
+}
+
+.resultados-busqueda button strong {
+  color: #1e293b;
+  font-size: 15px;
+}
+
+.resultados-busqueda button span {
+  color: #64748b;
+  font-size: 13px;
+}
+/* ENCABEZADO DE BUSQUEDA */
+.busqueda-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f1f5f9;
+  border-bottom: 1px solid #dce3eb;
+}
+
+.busqueda-encabezado strong {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.busqueda-encabezado button {
+  width: auto;
+  padding: 7px 12px;
+  border: none;
+  border-radius: 7px;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.busqueda-encabezado button:hover {
+  background: #fecaca;
+}
+/* PRODUCTO SELECCIONADO CON FLECHAS */
+.resultados-busqueda button.producto-resaltado {
+  background: #dbeafe;
+  border-left: 5px solid #2563eb;
+}
+
+.resultados-busqueda button.producto-resaltado strong {
+  color: #1d4ed8;
+}
+/* ENCABEZADO CON LOGO DE LA EMPRESA */
+.topbar-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.brand-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+}
+
+.logo-empresa {
+  display: block;
+  width: min(650px, 90%);
+  max-height: 230px;
+  object-fit: contain;
+}
+
+.brand-logo h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+
+.brand-logo p {
+  margin: 7px 0 0;
+  font-size: 16px;
+}
+
+.topbar-logo .status {
+  align-self: center;
+}
+
+@media (max-width: 750px) {
+  .logo-empresa {
+    width: 95%;
+    max-height: 170px;
+  }
+
+  .brand-logo h1 {
+    font-size: 22px;
+  }
+}

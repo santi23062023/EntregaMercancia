@@ -1,7 +1,35 @@
 import catalogo from '../data/catalogo.json'
 
+import catalogoManuales from '../data/catalogo-manuales.json'
+
 const buscarMaterial = (codigo) =>
   catalogo.base.find((item) => item.material === String(codigo))
+
+export function buscarProductoManual(codigo) {
+  const producto = catalogoManuales.productos.find(
+    (item) => item.material === String(codigo).trim(),
+  )
+
+  if (!producto) return null
+
+  return {
+    codigo: producto.material,
+    nombre: producto.producto,
+  }
+}
+
+export function buscarProductoPorCodigo(codigo) {
+  const material = buscarMaterial(codigo)
+
+  if (!material) return null
+
+  return {
+    codigoSucursal: material.material,
+    nombre: material.producto,
+    unidadBase: material.unidadBase,
+    unidadValoracion: material.unidadValoracion,
+  }
+}
 
 const buscarEquivalencia = (codigo) =>
   catalogo.equivalencias.find(

@@ -9,23 +9,47 @@ export function exportarExcel(productos, cliente) {
 
   const fechaArchivo = `${dia}-${mes}-${anio}`
 
+  const tiposManuales = [
+    'sucursal_manual',
+    'catalogo_manual',
+    'nuevo_manual',
+  ]
+
+  const esManual = (producto) =>
+    tiposManuales.includes(producto.tipoRegistro)
+
+  const cajasEscaneadas = productos.filter(
+    (producto) => !esManual(producto),
+  ).length
+
+  const capturasManuales = productos.filter(
+    (producto) => esManual(producto),
+  ).length
+
+  const pesoTotal = productos.reduce(
+    (total, producto) => total + Number(producto.peso || 0),
+    0,
+  )
+
   const detalle = productos.map((producto, index) => ({
     'No.': index + 1,
     'Código sucursal': producto.codigoSucursal,
     'Nombre del producto': producto.nombre,
-    'Peso (KG)': producto.peso,
-    'HU': producto.hu,
-    'Marbete': producto.marbete,
+    'Peso (KG)': Number(producto.peso || 0),
+    'HU': producto.hu || '',
+    'Marbete': producto.marbete || '',
+    'Tipo de registro': esManual(producto)
+      ? 'Captura manual'
+      : 'Marbete escaneado',
   }))
 
   const resumen = [
     { Concepto: 'Cliente / Repartidor', Información: cliente },
     { Concepto: 'Fecha de entrega', Información: fechaArchivo },
     { Concepto: 'Productos registrados', Información: productos.length },
-    {
-      Concepto: 'Peso total (KG)',
-      Información: productos.reduce((total, producto) => total + producto.peso, 0),
-    },
+    { Concepto: 'Cajas escaneadas', Información: cajasEscaneadas },
+    { Concepto: 'Capturas manuales', Información: capturasManuales },
+    { Concepto: 'Peso total (KG)', Información: Number(pesoTotal.toFixed(2)) },
   ]
 
   const libro = XLSX.utils.book_new()
