@@ -581,27 +581,40 @@ function limpiarTodaLaEntrega() {
         <meta charset="UTF-8">
         <title>Ticket de traspaso</title>
         <style>
-          @page {
-            size: 80mm auto;
-            margin: 3mm;
-          }
+          
+@page {
+  size: 80mm auto;
+  margin: 2mm;
+}
 
-          body {
-            width: 74mm;
-            margin: 0 auto;
-            font-family: Arial, sans-serif;
-            font-size: 11px;
-            color: #000;
-          }
+* {
+  box-sizing: border-box;
+}
 
-          .ticket-copy {
-            padding: 4px;
-          }
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
 
-          .segunda-copia {
-            break-before: page;
-            page-break-before: always;
-          }
+body {
+  width: 76mm;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  color: #000;
+}
+
+.ticket-copy {
+  width: 100%;
+  padding: 2mm 1mm;
+  overflow: hidden;
+}
+
+.segunda-copia {
+  break-before: page;
+  page-break-before: always;
+}
+
 .logo {
   display: block;
   width: 100%;
@@ -609,60 +622,76 @@ function limpiarTodaLaEntrega() {
   max-height: 22mm;
   height: auto;
   object-fit: contain;
-  margin: 0 auto 8px;
+  margin: 0 auto 6px;
 }
 
-          h2, h3, .centrado {
-            text-align: center;
-          }
+h2, h3, .centrado {
+  text-align: center;
+}
 
-          h2 {
-            font-size: 15px;
-          }
+h2 {
+  font-size: 14px;
+  margin: 5px 0 8px;
+}
 
-          h3 {
-            font-size: 12px;
-            margin-bottom: 6px;
-          }
+h3 {
+  font-size: 11px;
+  margin: 8px 0 5px;
+}
 
-          p {
-            margin: 6px 0;
-          }
+p {
+  margin: 5px 0;
+  overflow-wrap: anywhere;
+}
 
-          hr {
-            border: 0;
-            border-top: 1px dashed #000;
-            margin: 10px 0;
-          }
+hr {
+  border: 0;
+  border-top: 1px dashed #000;
+  margin: 8px 0;
+}
 
-          table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 9px;
-          }
+table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 8px;
+}
 
-          th, td {
-            text-align: left;
-            padding: 4px 2px;
-            border-bottom: 1px solid #ccc;
-            overflow-wrap: anywhere;
-          }
+th, td {
+  text-align: left;
+  padding: 3px 1px;
+  border-bottom: 1px solid #ccc;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
 
-          .numero {
-            text-align: right;
-            white-space: nowrap;
-          }
+th:first-child,
+td:first-child {
+  width: 25%;
+}
 
-          @media screen {
-            body {
-              padding: 15px;
-            }
+th:last-child,
+td:last-child {
+  width: 20%;
+}
 
-            .ticket-copy {
-              border: 1px solid #ccc;
-              margin-bottom: 20px;
-            }
-          }
+.numero {
+  text-align: right;
+  white-space: nowrap;
+}
+
+@media screen {
+  body {
+    padding: 15px;
+    margin: 0 auto;
+  }
+
+  .ticket-copy {
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+  }
+}
+
         </style>
       </head>
       <body>
